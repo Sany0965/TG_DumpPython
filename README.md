@@ -38,12 +38,20 @@
 
 <table>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/Sany0965/TG_DumpPython/refs/heads/main/docs/file_00000000bcd4821098d293612f1fe813.png" alt="Скриншот приложения" width="420"></td>
-    <td><img src="https://raw.githubusercontent.com/Sany0965/TG_DumpPython/refs/heads/main/docs/Screenshot_20261111-162844.jpg" alt="Скриншот приложения" width="420"></td>
+    <td><img src="docs/Picsart_26-12-17_07-06-33-149.jpg" alt="Главная страница и выбор типа экспорта" width="320"></td>
+    <td><img src="docs/Picsart_26-12-17_07-09-25-792.jpg" alt="Страница аккаунта и активные сессии" width="320"></td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/Sany0965/TG_DumpPython/refs/heads/main/docs/Screenshot_20261111-162755.jpg" alt="Скриншот приложения" width="420"></td>
-    <td><img src="https://raw.githubusercontent.com/Sany0965/TG_DumpPython/refs/heads/main/docs/Screenshot_20261111-162748.jpg" alt="Скриншот приложения" width="420"></td>
+    <td><img src="docs/Screenshot_2026-12-17-07-01-40-356_ru.sany.tgdump-edit.jpg" alt="Журнал событий и статус экспорта" width="320"></td>
+    <td><img src="docs/Screenshot_2026-12-17-07-00-28-525_ru.sany.tgdump-edit.jpg" alt="Настройки обновлений и поддержки" width="320"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/Screenshot_2026-12-17-06-59-57-079_ru.sany.tgdump-edit.jpg" alt="Настройки темы и внешнего вида" width="320"></td>
+    <td><img src="docs/Screenshot_2026-12-17-06-59-24-258_ru.sany.tgdump-edit.jpg" alt="Настройки формата дампа и скорости обработки" width="320"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/Screenshot_2026-12-17-06-57-59-296_ru.sany.tgdump-edit.jpg" alt="Подключение аккаунта Telegram" width="320"></td>
+    <td></td>
   </tr>
 </table>
 
