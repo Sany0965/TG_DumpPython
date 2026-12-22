@@ -458,6 +458,10 @@ APK из тестового релиза содержит рабочие баз�
 - Telegram: [@worpli](https://t.me/worpli)
 - Сайт: [sany0965.github.io](https://sany0965.github.io/)
 
+## Разработчики
+
+- [CloudCoPilot](https://github.com/CloudCoPilot)
+
 ## Лицензия
 
 Проект распространяется согласно условиям лицензии, указанной в файле [LICENSE](LICENSE).
